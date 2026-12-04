@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stéphane KOUAKOU · Ingénieur DevOps</title>
+<meta name="description" content="Ingénieur DevOps à Abidjan : CI/CD, GitOps, Infrastructure as Code, Kubernetes, virtualisation et supervision de plateformes de production.">
+<meta property="og:title" content="Stéphane KOUAKOU · Ingénieur DevOps">
+<meta property="og:description" content="CI/CD, GitOps, Infrastructure as Code, Kubernetes, virtualisation et supervision de plateformes de production.">
+<meta property="og:image" content="https://messheno.github.io/img/banniere.png">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://messheno.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%226%22 fill=%22%230D222C%22/%3E%3Ctext x=%2216%22 y=%2222%22 font-family=%22sans-serif%22 font-size=%2215%22 font-weight=%22700%22 fill=%22%237FE0B0%22 text-anchor=%22middle%22%3ESK%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --nuit:#0D222C; --ocean:#143A4A; --lagon:#1C4D61;
+    --ciel:#9FD3E2; --brume:#CFE6EE; --menthe:#7FE0B0;
+    --papier:#F6F9FA; --encre:#13262E; --gris:#56707A; --trait:#DCE6EA;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Avenir Next","Segoe UI",system-ui,-apple-system,sans-serif;
+       color:var(--encre);background:var(--papier);line-height:1.6;font-size:17px}
+  a{color:var(--lagon)}
+  a:focus-visible{outline:3px solid var(--menthe);outline-offset:2px}
+
+  /* en-tête */
+  header{background:var(--nuit) url(img/banniere.png) center/cover no-repeat;color:#fff}
+  header .voile{background:linear-gradient(90deg,rgba(13,34,44,.96) 0%,rgba(13,34,44,.88) 45%,rgba(13,34,44,.35) 100%)}
+  nav{max-width:1040px;margin:0 auto;padding:18px 24px;display:flex;gap:22px;flex-wrap:wrap;font-size:15px}
+  nav a{color:var(--brume);text-decoration:none}
+  nav a:hover{color:#fff;text-decoration:underline}
+  .hero{max-width:1040px;margin:0 auto;padding:40px 24px 64px;display:flex;gap:32px;align-items:center}
+  .hero img{width:132px;height:132px;border-radius:50%;object-fit:cover;object-position:center 20%;
+            border:3px solid var(--ciel);flex:none}
+  .hero h1{margin:0;font-size:40px;line-height:1.15}
+  .hero .titre{margin:6px 0 14px;color:var(--ciel);font-size:20px;font-weight:600}
+  .hero p{margin:0;max-width:620px;color:var(--brume)}
+  .liens{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap}
+  .liens a{display:inline-block;padding:9px 18px;border-radius:8px;text-decoration:none;font-weight:600;font-size:15px}
+  .liens .plein{background:var(--menthe);color:var(--nuit)}
+  .liens .contour{border:1.5px solid var(--ciel);color:#fff}
+
+  main{max-width:1040px;margin:0 auto;padding:0 24px}
+  section{padding:56px 0 8px}
+  h2{font-size:26px;margin:0 0 22px;color:var(--nuit)}
+  h2::after{content:"";display:block;width:44px;height:3px;background:var(--menthe);margin-top:8px}
+
+  /* chiffres */
+  .chiffres{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:16px;margin-top:-34px}
+  .chiffre{background:#fff;border:1px solid var(--trait);border-radius:12px;padding:18px 20px;
+           box-shadow:0 6px 18px rgba(13,34,44,.06)}
+  .chiffre b{display:block;font-size:30px;color:var(--lagon);line-height:1.1}
+  .chiffre span{color:var(--gris);font-size:15px}
+
+  /* réalisations */
+  .cartes{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  .carte{background:#fff;border:1px solid var(--trait);border-radius:12px;padding:22px}
+  .carte h3{margin:0 0 6px;font-size:18px;color:var(--nuit)}
+  .carte .lieu{font-size:14px;color:var(--gris);margin-bottom:10px}
+  .carte p{margin:0;font-size:16px}
+  .etiquettes{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px;padding:0;list-style:none}
+  .etiquettes li{background:#EAF4F7;color:var(--ocean);border-radius:6px;padding:2px 9px;font-size:13.5px}
+
+  /* compétences */
+  .competences{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:14px 28px}
+  .competences div{border-left:3px solid var(--ciel);padding:2px 0 2px 14px}
+  .competences h3{margin:0;font-size:16px;color:var(--nuit)}
+  .competences p{margin:2px 0 0;font-size:15.5px;color:#2E4650}
+
+  /* parcours */
+  .parcours{list-style:none;margin:0;padding:0;position:relative}
+  .parcours::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--trait)}
+  .parcours li{position:relative;padding:0 0 26px 34px}
+  .parcours li::before{content:"";position:absolute;left:0;top:7px;width:16px;height:16px;border-radius:50%;
+                       background:#fff;border:3px solid var(--lagon)}
+  .parcours li.actuel::before{background:var(--menthe);border-color:var(--menthe)}
+  .parcours .dates{font-size:14px;color:var(--gris);font-weight:600}
+  .parcours h3{margin:2px 0 0;font-size:18px}
+  .parcours .ou{font-size:15px;color:var(--gris)}
+  .parcours p{margin:6px 0 0;font-size:16px}
+
+  /* formation */
+  .deux{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:28px}
+  .deux h3{font-size:17px;margin:0 0 10px;color:var(--nuit)}
+  .deux ul{margin:0;padding-left:18px}
+  .deux li{margin-bottom:8px;font-size:16px}
+  .deux .an{color:var(--gris);font-weight:600}
+
+  /* lab */
+  .lab{background:var(--nuit);color:var(--brume);border-radius:14px;padding:28px;display:grid;
+       grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:24px;align-items:start}
+  .lab h3{color:#fff;margin:0 0 8px;font-size:20px}
+  .lab p{margin:0 0 10px}
+  .pile{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+  .pile li{border:1.5px solid rgba(159,211,226,.45);border-radius:9px;padding:8px 14px;font-size:15px}
+  .pile li b{color:#fff}
+  .pile li.coupable{border-color:#FF8A66;background:rgba(255,138,102,.12)}
+
+  footer{max-width:1040px;margin:56px auto 0;padding:26px 24px 40px;border-top:1px solid var(--trait);
+         color:var(--gris);font-size:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+  @media (max-width:640px){
+    body{font-size:16px}
+    .hero{flex-direction:column;align-items:flex-start;padding-top:16px}
+    .hero h1{font-size:32px}
+    .cartes{grid-template-columns:1fr}
+    header .voile{background:rgba(13,34,44,.92)}
+  }
+  @media print{
+    header{background:none;color:var(--encre)} header .voile{background:none}
+    .hero p,.hero .titre{color:var(--encre)} nav,.liens{display:none}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="voile">
+    <nav aria-label="Sections">
+      <a href="#realisations">Réalisations</a>
+      <a href="#competences">Compétences</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#formation">Formation</a>
+      <a href="#lab">Lab</a>
+    </nav>
+    <div class="hero">
+      <img src="img/photo.jpg" alt="" width="132" height="132">
+      <div>
+        <h1>Stéphane KOUAKOU</h1>
+        <div class="titre">Ingénieur DevOps · Abidjan, Côte d’Ivoire</div>
+        <p>J’automatise la livraison des applications et la mise en place des environnements.
+          J’exploite aussi les clusters Kubernetes et les plateformes de virtualisation qui les font
+          tourner, et je les supervise. J’ai travaillé sur des systèmes critiques, dans l’identité
+          numérique et le paiement électronique, puis sur un cloud privé pour les banques.</p>
+        <div class="liens">
+          <a class="plein" href="https://www.linkedin.com/in/stephane-kouakou">LinkedIn</a>
+          <a class="contour" href="https://github.com/messheno">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <div class="chiffres" role="group" aria-label="En bref">
+    <div class="chiffre"><b>Plus de 8 ans</b><span>dans le logiciel et les infrastructures</span></div>
+    <div class="chiffre"><b>Plus de 4 ans</b><span>en DevOps et en exploitation de production</span></div>
+    <div class="chiffre"><b>Systèmes critiques</b><span>identité numérique, paiement, cloud bancaire</span></div>
+  </div>
+
+  <section id="realisations">
+    <h2>Réalisations</h2>
+    <div class="cartes">
+      <article class="carte">
+        <h3>Livraison industrialisée</h3>
+        <div class="lieu">Projet d’identification unique financé par la Banque mondiale</div>
+        <p>Chaque version suit la même chaîne en recette et en production. Les environnements
+          sont décrits en code&#8239;; les secrets restent hors du dépôt, dans Vault.</p>
+        <ul class="etiquettes"><li>GitLab CI</li><li>Argo CD</li><li>Terraform</li><li>OpenTofu</li><li>Ansible</li><li>Vault</li><li>Trivy</li></ul>
+      </article>
+      <article class="carte">
+        <h3>Plateforme d’identité MOSIP</h3>
+        <div class="lieu">Même projet, après une formation à l’IIIT Bangalore</div>
+        <p>Déploiement de MOSIP et de ses services sur un cluster Kubernetes géré par Rancher, sur des
+          machines virtuelles créées par code puis configurées par Ansible.</p>
+        <ul class="etiquettes"><li>Kubernetes RKE</li><li>Rancher</li><li>Helm</li><li>Istio</li><li>PostgreSQL</li><li>Keycloak</li><li>Kafka</li><li>MinIO</li></ul>
+      </article>
+      <article class="carte">
+        <h3>Preuve de vie biométrique</h3>
+        <div class="lieu">Même projet</div>
+        <p>Plateforme GitOps sur Kubernetes pour un projet de preuve de vie biométrique, supervisée
+          avec Prometheus et Grafana.</p>
+        <ul class="etiquettes"><li>Kubernetes</li><li>Argo CD</li><li>Kustomize</li><li>Prometheus</li><li>Grafana</li></ul>
+      </article>
+      <article class="carte">
+        <h3>Cloud privé pour les banques</h3>
+        <div class="lieu">Dataconnect, à la tête de l’équipe orchestration et automatisation</div>
+        <p>Plateforme de cloud privé sur des clusters Proxmox, hyperconvergés avec Ceph ou sur ZFS local
+          répliqué&nbsp;: mises à jour, ajout de nœuds, migrations de machines virtuelles.</p>
+        <ul class="etiquettes"><li>Proxmox VE</li><li>Ceph</li><li>ZFS</li><li>VMware vSphere</li><li>Kubernetes</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="competences">
+    <h2>Compétences</h2>
+    <div class="competences">
+      <div><h3>CI/CD et DevSecOps</h3><p>GitLab CI, GitHub Actions, Jenkins, Argo CD, Artifactory, Harbor, HashiCorp Vault, OpenBao, SonarQube, Trivy, Gitleaks</p></div>
+      <div><h3>Infrastructure as Code</h3><p>Terraform, OpenTofu, Ansible (tests Molecule)</p></div>
+      <div><h3>Conteneurs et orchestration</h3><p>Docker, Kubernetes (RKE, RKE2, EKS, kubeadm, k3s, k3d), Rancher, Helm, Cilium, Istio, Longhorn&#8239;; Talos Linux en expérimentation</p></div>
+      <div><h3>Virtualisation et hyperconvergence</h3><p>Proxmox VE (Ceph, ZFS), XenServer, VMware vSphere&#8239;; Nutanix AOS/AHV en lab (Community Edition)</p></div>
+      <div><h3>Systèmes et services</h3><p>Linux (Ubuntu, Debian, CentOS, Alpine), Windows Server, PostgreSQL (CloudNativePG), Kafka, RabbitMQ, Redis, MinIO, Nginx, Microsoft 365</p></div>
+      <div><h3>Supervision et observabilité</h3><p>Prometheus, Alertmanager, Grafana, Loki, Tempo, OpenTelemetry, Zabbix, Elastic Stack, OpenSearch</p></div>
+      <div><h3>Réseau et sécurité</h3><p>VLAN, segmentation, pare-feu, WireGuard, Keycloak (SSO, OIDC), Teleport, Wazuh (SIEM, PCI DSS)</p></div>
+      <div><h3>Cloud public</h3><p>AWS (EC2, ECS, EKS, S3, VPC, IAM, KMS), Google Cloud</p></div>
+      <div><h3>Développement</h3><p>Bash, Python, PowerShell, Go, Rust, Java, PHP (Laravel), JavaScript/TypeScript, Flutter</p></div>
+    </div>
+  </section>
+
+  <section id="parcours">
+    <h2>Parcours</h2>
+    <ol class="parcours">
+      <li class="actuel">
+        <div class="dates">Depuis novembre 2024</div>
+        <h3>Ingénieur DevOps</h3>
+        <div class="ou">UGP WURI, projet d’identification unique financé par la Banque mondiale</div>
+        <p>CI/CD et GitOps pour toutes les applications, environnements décrits en code, MOSIP sur
+          Kubernetes, cluster Proxmox VE et hôtes XenServer, sauvegardes et PRA, supervision et support
+          de niveau 2 et 3.</p>
+      </li>
+      <li>
+        <div class="dates">Avril 2024 à novembre 2024</div>
+        <h3>Administrateur système et DevOps</h3>
+        <div class="ou">Push CI / Panelys SAS, fintech de paiement (compte mobile et carte Visa)</div>
+        <p>Compte AWS et clusters EKS, déploiement GitOps avec Argo CD, pipelines réutilisables, supervision
+          de sécurité avec Wazuh (conformité PCI DSS), Windows Server et Microsoft 365.</p>
+      </li>
+      <li>
+        <div class="dates">Août 2023 à avril 2024</div>
+        <h3 lang="en">Cloud Orchestration Engineer</h3>
+        <div class="ou">Dataconnect Côte d’Ivoire, services IT managés pour banques et assurances, groupe NDA</div>
+        <p>Responsable de l’équipe orchestration et automatisation&#8239;; cloud privé sur Proxmox et Ceph,
+          machines virtuelles sous VMware vSphere, Kubernetes et CI/CD.</p>
+      </li>
+      <li>
+        <div class="dates">Novembre 2022 à août 2023</div>
+        <h3 lang="en">Infrastructures Software Engineer</h3>
+        <div class="ou">Devolution SAS, groupe NDA</div>
+        <p>Migration de l’infrastructure vers AWS (EC2, ECS) avec déploiement continu&#8239;; GitLab, SonarQube,
+          Ansible, Terraform, Docker Swarm&#8239;; microservices en Go.</p>
+      </li>
+      <li>
+        <div class="dates">Août 2021 à septembre 2022</div>
+        <h3>Chef de projet informatique (rôle de tech lead et de lead developer)</h3>
+        <div class="ou">KMT Africa, biométrie et sécurisation de documents</div>
+        <p>Biométrie et enrôlement, lecture des documents de voyage (Doc 9303 de l’OACI), gestion à distance
+          de terminaux de paiement Android, sécurisation de documents par QR code et Data Matrix.</p>
+      </li>
+      <li>
+        <div class="dates">Octobre 2020 à août 2021</div>
+        <h3>Lead Developer et responsable informatique</h3>
+        <div class="ou">S-Cash Payment, fintech de banque mobile</div>
+        <p>Infrastructure cloud (AWS, Google Cloud) et microservices de la plateforme de paiement&#8239;;
+          direction de l’équipe de développement.</p>
+      </li>
+      <li>
+        <div class="dates">Mars 2018 à octobre 2020</div>
+        <h3>Développeur Full Stack</h3>
+        <div class="ou">Africa Digital Connect</div>
+        <p>Applications web et mobiles, intégration de solutions partenaires, intégration continue avec Jenkins.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="formation">
+    <h2>Formation</h2>
+    <div class="deux">
+      <div>
+        <h3>Diplômes, Groupe Ivoire Académie (GIA)</h3>
+        <ul>
+          <li><span class="an">2016</span> · Diplôme d’ingénieur en informatique, génie logiciel</li>
+          <li><span class="an">2015</span> · Diplôme ingénieur des techniques (DIT), génie logiciel</li>
+          <li><span class="an">2014</span> · Diplôme supérieur de spécialité (DSS), génie logiciel</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Formation continue</h3>
+        <ul>
+          <li><span class="an">2025</span> · <span lang="en">Certified Kubernetes Administrator Training</span>, Edoxi Training Institute (attestation de formation, 35&nbsp;h)</li>
+          <li><span class="an">2025</span> · <span lang="en">AWS Solution Architect Associate Training</span>, Edoxi Training Institute (attestation de formation, 35&nbsp;h)</li>
+          <li><span class="an">2025</span> · <span lang="en">Advanced Training Course in MOSIP Technology</span>, IIIT Bangalore (certificat de participation)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="lab">
+    <h2>En ce moment&nbsp;: un lab Nutanix</h2>
+    <div class="lab">
+      <div>
+        <h3>Trois nœuds virtuels sur Proxmox VE</h3>
+        <p>Nutanix Community Edition, AOS et AHV, facteur de réplication 2. Le cluster monte et les machines
+          virtuelles tournent&#8239;; la migration à chaud passe sans perte.</p>
+        <p>Puis le déploiement de Prism Central cale. Le coupable n’était pas Nutanix&nbsp;: le contrôleur RAID
+          du serveur, réglé en Write Through avec le cache des disques coupé, faisait attendre chaque
+          écriture. Toute la pile ralentissait au-dessus.</p>
+        <p>Ce que j’en garde&nbsp;: en hyperconvergé, quand tout ralentit, on regarde d’abord le stockage.</p>
+      </div>
+      <ol class="pile" aria-label="La pile du lab, du haut vers le bas">
+        <li><b>Prism Central</b> · le déploiement cale</li>
+        <li><b>Nutanix AOS</b> · ZooKeeper au ralenti, un disque sorti</li>
+        <li><b>ZFS sur Proxmox VE</b> · environ une seconde de file d’attente</li>
+        <li class="coupable"><b>Contrôleur RAID</b> · Write Through, environ 10 ms par écriture</li>
+        <li><b>SSD</b></li>
+      </ol>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <span>Stéphane KOUAKOU · Abidjan, Côte d’Ivoire</span>
+  <span><a href="https://www.linkedin.com/in/stephane-kouakou">LinkedIn</a> · <a href="https://github.com/messheno">GitHub</a></span>
+</footer>
+
+</body>
+</html>
